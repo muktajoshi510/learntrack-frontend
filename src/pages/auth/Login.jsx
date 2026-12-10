@@ -47,7 +47,7 @@ export default function Login() {
             <GraduationCap className="w-7 h-7" />
           </div>
           <h1 className="text-2xl font-bold text-slate-900">
-            Welcome back to VidyaSetu
+            Welcome to VidyaSetu
           </h1>
           <p className="text-sm text-slate-500">
             Select your role and sign in to continue
