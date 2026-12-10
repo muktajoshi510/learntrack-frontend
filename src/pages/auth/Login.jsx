@@ -17,7 +17,6 @@ export default function Login() {
   const [showPassword, setShowPassword] = useState(false);
   const navigate = useNavigate();
 
-  // Automatically update placeholder/demo email when switching role tabs
   const handleRoleChange = (selectedRole) => {
     setRole(selectedRole);
     if (selectedRole === "STUDENT") setEmail("aarav@example.com");
@@ -43,20 +42,18 @@ export default function Login() {
   return (
     <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4">
       <div className="max-w-md w-full bg-white rounded-2xl shadow-sm border border-slate-200 p-8 space-y-6">
-        {/* Header */}
         <div className="text-center space-y-2">
           <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-indigo-50 text-[#4F46E5]">
             <GraduationCap className="w-7 h-7" />
           </div>
           <h1 className="text-2xl font-bold text-slate-900">
-            Welcome back to LearnTrack
+            Welcome back to VidyaSetu
           </h1>
           <p className="text-sm text-slate-500">
             Select your role and sign in to continue
           </p>
         </div>
 
-        {/* Role Selector Tabs (3 Clickable Cards) */}
         <div className="grid grid-cols-3 gap-2.5">
           <button
             type="button"
@@ -98,7 +95,6 @@ export default function Login() {
           </button>
         </div>
 
-        {/* Login Form */}
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
             <label className="block text-sm font-medium text-slate-700 mb-1">

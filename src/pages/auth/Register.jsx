@@ -28,14 +28,13 @@ export default function Register() {
             <GraduationCap className="w-7 h-7" />
           </div>
           <h1 className="text-2xl font-bold text-slate-900">
-            Create your LearnTrack account
+            Create your VidyaSetu account
           </h1>
           <p className="text-sm text-slate-500">
             Choose your role to get started
           </p>
         </div>
 
-        {/* 3 Role Selector Cards */}
         <div className="grid grid-cols-3 gap-2.5">
           <button
             type="button"

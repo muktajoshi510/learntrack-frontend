@@ -36,7 +36,7 @@ export default function AppShell({ role = "STUDENT", userName = "Aarav Sharma" }
   const links =
     role === "ADMIN" ? adminLinks : role === "INSTRUCTOR" ? instructorLinks : studentLinks;
 
-  const currentTitle = links.find((l) => location.pathname.startsWith(l.path))?.name || "LearnTrack";
+  const currentTitle = links.find((l) => location.pathname.startsWith(l.path))?.name || "VidyaSetu";
 
   const roleBadgeStyle = () => {
     if (role === "ADMIN") return "bg-rose-100 text-rose-700";
@@ -49,7 +49,7 @@ export default function AppShell({ role = "STUDENT", userName = "Aarav Sharma" }
       <aside className="w-60 fixed inset-y-0 left-0 bg-white border-r border-[#E2E8F0] flex flex-col z-20">
         <div className="h-16 px-6 flex items-center gap-2.5 border-b border-[#E2E8F0]">
           <GraduationCap className="w-7 h-7 text-[#4F46E5]" />
-          <span className="text-xl font-bold tracking-tight text-slate-900">LearnTrack</span>
+          <span className="text-xl font-bold tracking-tight text-slate-900">VidyaSetu</span>
         </div>
 
         <nav className="flex-1 py-4 space-y-1">
